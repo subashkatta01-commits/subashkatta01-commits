@@ -1,4 +1,4 @@
-I am SUbhash
+Hi,I'm Subhash 😀
 Aspiring AI Engineer | Building LLM Applications, Data Pipelines & Intelligent Systems
 
 I focus on turning machine learning models and LLMs into practical, production-ready applications. Currently exploring RAG architectures, data annotation pipelines, and scalable AI backends.
